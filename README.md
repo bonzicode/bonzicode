@@ -15,6 +15,7 @@ whoami:
   homelab:   Unraid · Immich · Nextcloud · way too many containers
   hobbies:   [anime, figures, Kickstarter, breaking things on purpose]
   fuel:      coffee ☕ + tea 🍵
+  status:    probably reading docs at 3am
   motto:     "It works on my server."
 ```
 
