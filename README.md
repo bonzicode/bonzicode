@@ -22,7 +22,7 @@ whoami:
 <h3 align="center">🧰 Toolbox</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,arch,ubuntu,docker,python,kotlin,androidstudio,bash,git,cloudflare,nginx,vscode&perline=12&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=linux,arch,ubuntu,docker,python,kotlin,androidstudio,bash,git,github,cloudflare,nginx,vscode&perline=12&theme=dark" />
 </p>
 
 <h3 align="center">🏠 Homelab</h3>
