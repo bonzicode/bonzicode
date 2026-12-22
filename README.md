@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a1b27,40:6e3ff3,100:ff6ec7&height=220&section=header&text=bonzicode&fontSize=70&fontColor=ffffff&animation=twinkling&stroke=ff6ec7&strokeWidth=1&desc=%E2%8B%86%EF%BD%A1%C2%B0%E2%9C%A9%20professional%20geek%20%E2%9C%A9%C2%B0%EF%BD%A1%E2%8B%86&descSize=18&descAlignY=72" width="100%"/>
 
-<a href="https://github.com/bonzicode"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF6EC7&center=true&vCenter=true&width=620&lines=%24+whoami+%E2%86%92+a+certified+freaky+geek+%F0%9F%A6%96;Self-hosting+everything+since+forever;Running+way+too+many+containers+at+home;Powered+by+coffee%2C+anime+and+bad+jokes+%F0%9F%8D%BA;If+it+has+an+API%2C+I+will+automate+it" alt="typing"/></a>
+<a href="https://github.com/bonzicode"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF6EC7&center=true&vCenter=true&width=620&lines=%24+whoami+%E2%86%92+a+certified+freaky+geek+%F0%9F%A6%96;Self-hosting+everything+since+forever;Running+way+too+many+containers+at+home;Powered+by+coffee%2C+anime+and+bad+jokes+%E2%98%95;If+it+has+an+API%2C+I+will+automate+it" alt="typing"/></a>
 
 </div>
 
@@ -14,7 +14,7 @@ whoami:
   stack:     [Linux, Docker, Python, Kotlin, Home Assistant]
   homelab:   Unraid · Immich · Nextcloud · way too many containers
   hobbies:   [anime, figures, Kickstarter, breaking things on purpose]
-  fuel:      coffee ☕ + beer 🍺
+  fuel:      coffee ☕ + tea 🍵
   motto:     "It works on my server."
 ```
 
